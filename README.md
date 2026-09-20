@@ -71,7 +71,7 @@ These are illustrative requests and expected deliverables, not performance bench
 **Expected output:** the same usable skill, plus a cover, two aligned READMEs, language buttons, a first-use example, compatibility and reference sections, and a license. If publication is authorized, a public repository and downloadable release are also verified.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Inspect content and scope] --> B[Explain value and use cases]
     B --> C[Bilingual docs and visuals]
     C --> D[Check rights and package]
