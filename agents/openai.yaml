@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub 打包"
+  short_description: "将项目打包为中英双语、图文清晰、用例明确且适合分享的 MIT 开源仓库"
+  default_prompt: "使用 $github-packager 将当前项目整理成中英双语、带语言按钮和清晰用例的 MIT GitHub 开源包；按我本次说明的范围准备或发布。"
