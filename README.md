@@ -132,3 +132,8 @@ Maintainers: see [AGENTS.md](AGENTS.md) and [PROJECT_STATE.md](PROJECT_STATE.md)
 ## 8. License
 
 [MIT](LICENSE) © 2026 Jay Tang. Retain applicable notices when reusing the material.
+
+<!-- storage-location -->
+---
+
+Storage: materials for this project that are not code (data, documents, large files), if any, are kept in the owner's Google Drive at `归档/ai-lab/github-packager/`.
